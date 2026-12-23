@@ -11,25 +11,31 @@
 <header><div class="wrap"><a href="#top"><strong>AI Memory Audit</strong></a>
 <nav aria-label="Main"><a href="#start">Install</a><a href="#price">Pricing</a><a href="privacy.html">Privacy</a></nav></div></header>
 <main id="top">
-<div class="wrap">
-  <h1>See what your AI remembers, and what it opened.</h1>
-  <p class="lede">Claude Code keeps notes about you and a log of everything it did. This app reads them on your own computer, shows you in plain language, and lets you remove what you don't want kept.</p>
+<div class="hero"><div class="wrap">
+  <h1>See what your AI remembers, and <mark>what it opened</mark>.</h1>
+  <p class="lede">Claude Code keeps notes about you and a log of what it did. This app reads them on your own computer, explains them in plain language, and lets you remove what you don't want kept.</p>
   <div class="go"><a class="button" href="#start">Try it free</a><a class="button quiet" href="#price">See pricing</a></div>
-  <p class="dim">For Mac and Linux. No account. Nothing is uploaded.</p>
-  <figure><img src="accessed.jpg" width="1250" height="838" alt="A list of files the AI opened. A settings file and a tax return are marked as looking private.">
-  <figcaption>Every file, website, search and connector in its logs, with private-looking files first. Shown with made-up data.</figcaption></figure>
-</div>
+  <p class="dim">For Mac and Linux. No account. Your files stay on your computer.</p>
+</div></div>
+<div class="wrap"><figure class="lead"><img src="overview.jpg" width="1280" height="846" alt="The app's first page: five notes, two passwords or keys in the logs, and two private-looking files opened.">
+  <figcaption>The first page shows what needs your attention. Pictures use made-up data.</figcaption></figure></div>
 
 <section><div class="wrap split">
   <div><h2>Its notes about you, in your hands</h2>
-  <p>Family, health, money, work. Read each note, see which ones load automatically, then edit or remove them. The original is saved first, so you can undo.</p></div>
-  <figure><img src="remembers.jpg" width="1250" height="837" loading="lazy" alt="A list of saved notes about a person's family, knee surgery and bakery website, each with view, edit and remove buttons."></figure>
+  <p>Family, health, money, work. Read each note, see why it probably exists, then edit or remove it. The original is saved first, so you can undo.</p></div>
+  <figure><img src="remembers.jpg" width="1280" height="846" loading="lazy" alt="Notes shown as coloured cards about family, knee surgery and writing style, each with open, edit and remove buttons."></figure>
+</div></section>
+
+<section><div class="wrap split flip">
+  <div><h2>Private files, highlighted</h2>
+  <p>See the files, websites, searches and connectors in its logs. Anything that looks private comes first, like a settings file or a tax return.</p></div>
+  <figure><img src="accessed.jpg" width="1280" height="846" loading="lazy" alt="A list of what the AI opened. A settings file and a tax return are highlighted in yellow."></figure>
 </div></section>
 
 <section><div class="wrap">
   <h2>Also inside</h2>
   <dl>
-    <div><dt>Leaked passwords and keys</dt><dd>Finds secrets that ended up in saved sessions, then blanks them out of the logs.</dd></div>
+    <div><dt>Leaked passwords and keys</dt><dd>Finds secrets that ended up in saved sessions, then blanks them out of the logs. It does the same for emails and phone numbers you typed.</dd></div>
     <div><dt>A timeline</dt><dd>Shows which notes were added, changed or removed since you last looked.</dd></div>
     <div><dt>Export checker</dt><dd>Download your data from ChatGPT, Claude or Gemini and find the chats that mention something personal.</dd></div>
     <div><dt>Checks for teams</dt><dd>A command that fails when a secret is found, and a summary with counts only.</dd></div>
@@ -43,24 +49,32 @@
 </div></section>
 
 <section id="start"><div class="wrap">
-  <h2>Start in two steps</h2>
+  <h2>Get the Mac app</h2>
+  <div class="go"><a class="button" href="https://github.com/prabhsimransingh/ai-memory-audit-site/releases/latest/download/AI-Memory-Audit-Apple-chip.zip">Download for Apple chip</a><a class="button quiet" href="https://github.com/prabhsimransingh/ai-memory-audit-site/releases/latest/download/AI-Memory-Audit-Intel.zip">Download for Intel</a></div>
+  <p class="dim">For macOS 12 or newer. Not sure which Mac you have? Open the Apple menu and choose About This Mac. If it says M1 or any later M chip, pick Apple chip.</p>
+  <h3>The first time you open it</h3>
+  <p>Your Mac will say it can't check the app. That's because we haven't registered with Apple's paid developer program yet. If you're comfortable going ahead:</p>
   <ol>
-    <li><a href="ai-memory-audit.pyz" download>Download the app</a>. It's one small file.</li>
-    <li>Open Terminal and run it. The dashboard opens in your browser.
-      <div class="code"><code id="command">python3 ~/Downloads/ai-memory-audit.pyz</code><button class="button quiet" id="copy" type="button">Copy</button></div></li>
+    <li>Open the downloaded zip, then drag AI Memory Audit to your Applications folder.</li>
+    <li>Open the app. When the warning appears, choose Done.</li>
+    <li>Open System Settings, then Privacy &amp; Security. Scroll down and choose Open Anyway next to AI Memory Audit.</li>
   </ol>
-  <p class="dim">Needs Python 3.9 or newer. If your Mac offers to install command line tools, that's Apple's own Python installer. You can compare the file with its <a href="ai-memory-audit.pyz.sha256">checksum</a>. It's readable Python inside a zip file, so you can check what it does.</p>
+  <p class="dim">You only do this once. Prefer to wait? That's sensible too.</p>
+  <h3>On Linux, or if you like Terminal</h3>
+  <p>Download <a href="ai-memory-audit.pyz" download>the single-file version</a> and run it. It needs Python 3.9 or newer.</p>
+  <div class="code"><code id="command">python3 ~/Downloads/ai-memory-audit.pyz</code><button class="button quiet" id="copy" type="button">Copy</button></div>
+  <p class="dim">You can compare it with its <a href="ai-memory-audit.pyz.sha256">checksum</a>. It's readable Python inside a zip file, so you can check what it does.</p>
 </div></section>
 
 <section id="price"><div class="wrap">
   <h2>Free to look. Pay to keep watch.</h2>
-  <p>Every download starts with 14 days of everything. After that, you choose.</p>
+  <p>You start with 14 days of everything. After that, you choose.</p>
   <div class="plans">
     <div class="plan"><h3>Free</h3><div class="price">$0</div>
       <ul><li>Read, edit and remove notes</li><li>Undo any change</li><li>See leaked passwords and keys</li><li>The last 7 days of access history</li><li>Check exports</li></ul>
       <a class="button quiet" href="#start">Get it</a></div>
     <div class="plan"><h3>Pro</h3><div class="price">$5 a month</div><p class="dim">Or $39 a year, or $79 once.</p>
-      <ul><li>Everything in Free</li><li>Clean secrets out of logs</li><li>The full access history</li><li>Timeline of changes</li><li>Masked reports</li></ul>
+      <ul><li>Everything in Free</li><li>Clean secrets and personal details out of logs</li><li>The full access history</li><li>Timeline of changes</li><li>Masked reports</li></ul>
       <p id="soon"><strong>Not on sale yet.</strong> The trial works today.</p>
       <div class="go"><a class="button" data-buy="monthly" hidden>$5 a month</a><a class="button quiet" data-buy="yearly" hidden>$39 a year</a><a class="button quiet" data-buy="lifetime" hidden>$79 once</a></div>
       <form id="waitlist" hidden><label for="email">Email me when Pro goes on sale</label><div class="go"><input id="email" name="email" type="email" required autocomplete="email"><button class="button">Tell me</button></div><div id="status" role="status"></div></form></div>
