@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Memory Audit: see what your AI remembers and accesses</title>
+<meta name="description" content="A free app that shows what Claude Code remembers about you, which files and sites it opened, and which passwords ended up in its logs. Nothing is uploaded.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><div class="wrap"><a href="#top"><strong>AI Memory Audit</strong></a>
+<nav aria-label="Main"><a href="#start">Install</a><a href="#price">Pricing</a><a href="privacy.html">Privacy</a></nav></div></header>
+<main id="top">
+<div class="wrap">
+  <h1>See what your AI remembers, and what it opened.</h1>
+  <p class="lede">Claude Code keeps notes about you and a log of everything it did. This app reads them on your own computer, shows you in plain language, and lets you remove what you don't want kept.</p>
+  <div class="go"><a class="button" href="#start">Try it free</a><a class="button quiet" href="#price">See pricing</a></div>
+  <p class="dim">For Mac and Linux. No account. Nothing is uploaded.</p>
+  <figure><img src="accessed.jpg" width="1250" height="838" alt="A list of files the AI opened. A settings file and a tax return are marked as looking private.">
+  <figcaption>Every file, website, search and connector in its logs, with private-looking files first. Shown with made-up data.</figcaption></figure>
+</div>
+
+<section><div class="wrap split">
+  <div><h2>Its notes about you, in your hands</h2>
+  <p>Family, health, money, work. Read each note, see which ones load automatically, then edit or remove them. The original is saved first, so you can undo.</p></div>
+  <figure><img src="remembers.jpg" width="1250" height="837" loading="lazy" alt="A list of saved notes about a person's family, knee surgery and bakery website, each with view, edit and remove buttons."></figure>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Also inside</h2>
+  <dl>
+    <div><dt>Leaked passwords and keys</dt><dd>Finds secrets that ended up in saved sessions, then blanks them out of the logs.</dd></div>
+    <div><dt>A timeline</dt><dd>Shows which notes were added, changed or removed since you last looked.</dd></div>
+    <div><dt>Export checker</dt><dd>Download your data from ChatGPT, Claude or Gemini and find the chats that mention something personal.</dd></div>
+    <div><dt>Checks for teams</dt><dd>A command that fails when a secret is found, and a summary with counts only.</dd></div>
+  </dl>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What it can't do</h2>
+  <p>It can't read or delete what ChatGPT, Claude or Gemini store on their servers. For those, it checks the copy you download and tells you which chats to delete yourself.</p>
+  <p>It can't show an AI's private reasoning. It finds secrets and subjects by matching patterns, so expect some misses and some false alarms.</p>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <h2>Start in two steps</h2>
+  <ol>
+    <li><a href="ai-memory-audit.pyz" download>Download the app</a>. It's one small file.</li>
+    <li>Open Terminal and run it. The dashboard opens in your browser.
+      <div class="code"><code id="command">python3 ~/Downloads/ai-memory-audit.pyz</code><button class="button quiet" id="copy" type="button">Copy</button></div></li>
+  </ol>
+  <p class="dim">Needs Python 3.9 or newer. If your Mac offers to install command line tools, that's Apple's own Python installer. You can compare the file with its <a href="ai-memory-audit.pyz.sha256">checksum</a>. It's readable Python inside a zip file, so you can check what it does.</p>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <h2>Free to look. Pay to keep watch.</h2>
+  <p>Every download starts with 14 days of everything. After that, you choose.</p>
+  <div class="plans">
+    <div class="plan"><h3>Free</h3><div class="price">$0</div>
+      <ul><li>Read, edit and remove notes</li><li>Undo any change</li><li>See leaked passwords and keys</li><li>The last 7 days of access history</li><li>Check exports</li></ul>
+      <a class="button quiet" href="#start">Get it</a></div>
+    <div class="plan"><h3>Pro</h3><div class="price">$5 a month</div><p class="dim">Or $39 a year, or $79 once.</p>
+      <ul><li>Everything in Free</li><li>Clean secrets out of logs</li><li>The full access history</li><li>Timeline of changes</li><li>Masked reports</li></ul>
+      <p id="soon"><strong>Not on sale yet.</strong> The trial works today.</p>
+      <div class="go"><a class="button" data-buy="monthly" hidden>$5 a month</a><a class="button quiet" data-buy="yearly" hidden>$39 a year</a><a class="button quiet" data-buy="lifetime" hidden>$79 once</a></div>
+      <form id="waitlist" hidden><label for="email">Email me when Pro goes on sale</label><div class="go"><input id="email" name="email" type="email" required autocomplete="email"><button class="button">Tell me</button></div><div id="status" role="status"></div></form></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Independent software, not connected with Anthropic, OpenAI or Google. <a href="privacy.html">Privacy</a></div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
