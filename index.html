@@ -3,54 +3,75 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Memory Audit: see what your AI remembers and accesses</title>
+<title>AI Memory Audit: see what your AI wrote down about you</title>
 <meta name="description" content="A free app that shows what Claude Code remembers about you, which files and sites it opened, and which passwords ended up in its logs. Nothing is uploaded.">
+<meta name="theme-color" content="#5b2be0">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header><div class="wrap"><a href="#top"><strong>AI Memory Audit</strong></a>
-<nav aria-label="Main"><a href="#start">Install</a><a href="#price">Pricing</a><a href="privacy.html">Privacy</a></nav></div></header>
+<header><div class="wrap"><a href="#top" class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>AI Memory Audit</a>
+<nav aria-label="Main"><a href="#connects">What it reads</a><a href="#journey">How it works</a><a href="#price">Pricing</a><a class="button white" href="#start">Get the app</a></nav></div></header>
 <main id="top">
 <div class="hero"><div class="wrap">
-  <h1>See what your AI remembers, and <mark>what it opened</mark>.</h1>
-  <p class="lede">Claude Code keeps notes about you and a log of what it did. This app reads them on your own computer, explains them in plain language, and lets you remove what you don't want kept.</p>
-  <div class="go"><a class="button" href="#start">Try it free</a><a class="button quiet" href="#price">See pricing</a></div>
-  <p class="dim">For Mac and Linux. No account. Your files stay on your computer.</p>
+  <div>
+    <h1>Your AI has been taking notes on you.</h1>
+    <p class="lede">Claude Code saves notes and logs on your computer. This app shows you what's in them, in plain words, and lets you decide what stays.</p>
+    <div class="go"><a class="button yellowbtn" href="#start">Download for Mac</a><a class="button ghost" href="#journey">See how it works</a></div>
+    <p class="small">Free to start. No account. Nothing is uploaded.</p>
+  </div>
+  <div class="play" id="play">
+    <div class="scorebar"><div class="dial"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="rail" cx="60" cy="60" r="52"/><circle class="fill" id="arc" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="100" stroke-dashoffset="70"/></svg><b id="points">30</b></div>
+      <p><strong>Try it.</strong> <span id="say">Rosa's AI saved these. What would you keep?</span></p></div>
+    <div class="deck" id="deck"><article class="card"><small>About you</small><p>Recovering from knee surgery until March</p></article></div>
+    <div class="choose" id="choose" hidden><button type="button" class="button soft" id="no">Forget it</button><button type="button" class="button white" id="yes">Keep it</button></div>
+    <p class="small">Rosa is made up. This demo stays on this page.</p>
+  </div>
 </div></div>
-<div class="wrap"><figure class="lead"><img src="overview.jpg" width="1280" height="846" alt="The app's Home page. It says your AI knows 5 things about you, shows one note with Keep it and Forget it buttons, a privacy score of 30, two leaked passwords and keys, and two private files to check.">
-  <figcaption>The first page shows your privacy score and what to do next. Pictures use made-up data.</figcaption></figure></div>
 
-<section><div class="wrap split block purple">
-  <div><h2>Keep it or forget it</h2>
-  <p>Go through what it saved about you, one note at a time. Keep what helps and drop what doesn't. A copy is saved first, so you can undo.</p></div>
-  <figure><img src="remembers.jpg" width="1280" height="845" loading="lazy" alt="One note on a white card, about recovering from knee surgery, with a Forget it button and a Keep it button below it."></figure>
+<section id="connects"><div class="wrap">
+  <h2>What it connects to: only your own files</h2>
+  <p class="lede">There's nothing to link and no password to give. The app finds the files your AI tools already keep on your computer.</p>
+  <div class="map">
+    <div class="mac"><h3>Your computer</h3>
+      <ul class="from">
+        <li><strong>Claude Code's notes</strong>What it decided to remember</li>
+        <li><strong>Claude Code's logs</strong>Files, websites and searches it used</li>
+        <li><strong>Instruction files</strong>What Codex, Gemini CLI and others read first</li>
+      </ul>
+      <svg class="wires" viewBox="0 0 120 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C70 50 50 150 120 150M0 150H120M0 250C70 250 50 150 120 150"/></svg>
+      <div class="app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg><strong>AI Memory Audit</strong><span>Reads them and shows you</span></div>
+    </div>
+    <div class="cloud"><h3>On the internet</h3>
+      <p><strong>ChatGPT, Claude and Gemini accounts</strong>The app can't see inside these. Ask them for a copy of your data, drop the file into the app, and it's checked on your computer.</p>
+      <p><strong>Us</strong>We never see your notes, logs or files.</p></div>
+  </div>
 </div></section>
 
-<section><div class="wrap split flip block yellow">
-  <div><h2>See the private files it opened</h2>
-  <p>See the files, websites, searches and connectors in its logs. Anything that looks private comes first, like a settings file or a tax return.</p></div>
-  <figure><img src="accessed.jpg" width="1280" height="845" loading="lazy" alt="A list of what the AI opened. A settings file and a tax return are highlighted in yellow, each with an It's fine button."></figure>
+<section id="journey" class="night"><div class="wrap">
+  <h2>From “what does it know?” to “sorted”</h2>
+  <div class="steps">
+    <ol>
+      <li data-step="0"><h3>Open it</h3><p>It finds your AI's notes and logs by itself. The first page tells you how many notes there are, what they're about and where they came from.</p><img src="home.jpg" width="1080" height="790" loading="lazy" alt="The app's Home page. It says your AI saved 5 notes and shows a privacy score of 30, two leaked passwords and keys, and two private files to check."></li>
+      <li data-step="1"><h3>Keep it or forget it</h3><p>See one note at a time. Keep what helps you. Forget what your AI has no business knowing. A copy is saved first, so you can undo.</p><img src="review.jpg" width="1080" height="790" loading="lazy" alt="One note on a white card with a Forget it button and a Keep it button below."></li>
+      <li data-step="2"><h3>Cancel leaked passwords</h3><p>If you ever pasted a password or key into a session, it may still be sitting in a log. The app finds it, helps you cancel it, then cleans it out.</p><img src="secrets.jpg" width="1080" height="790" loading="lazy" alt="A leaked GitHub token, covered with a black bar, with two steps: make it useless, then clean it out of the logs."></li>
+      <li data-step="3"><h3>Check the private files</h3><p>See what it opened, with anything private at the top, like a tax return or a settings file. Mark what's fine and watch your score go up.</p><img src="activity.jpg" width="1080" height="790" loading="lazy" alt="A list of what the AI opened. A settings file and a tax return are highlighted in yellow."></li>
+    </ol>
+    <div class="screen" aria-hidden="true"><img src="home.jpg" alt=""><img src="review.jpg" alt=""><img src="secrets.jpg" alt=""><img src="activity.jpg" alt=""></div>
+  </div>
+  <p class="small">Pictures use made-up data.</p>
 </div></section>
 
 <section><div class="wrap">
-  <h2>Also inside</h2>
-  <dl>
-    <div><dt>A privacy score</dt><dd>You start at 100 and lose points only for things you can deal with. Cancel a leaked key or check a note, and the score goes up.</dd></div>
-    <div><dt>Leaked passwords and keys</dt><dd>Finds secrets that ended up in saved sessions, helps you cancel them, then blanks them out of the logs. It does the same for emails and phone numbers you typed.</dd></div>
-    <div><dt>What changed</dt><dd>Shows which notes were added, changed or removed since you last looked.</dd></div>
-    <div><dt>Alerts</dt><dd>Tells you when your AI saves or changes a note while the app is open.</dd></div>
-    <div><dt>Check a download</dt><dd>Download your data from ChatGPT, Claude or Gemini and find the chats that mention something personal.</dd></div>
-    <div><dt>Checks for teams</dt><dd>Set simple rules, like no leaked secrets. People choose to share counts, never what their notes say or are about.</dd></div>
-  </dl>
+  <h2>And while you're away from it</h2>
+  <div class="bento">
+    <div class="b orange"><h3>It tells you when something changes</h3><p>Leave it open and it lets you know when your AI saves, changes or removes a note.</p></div>
+    <div class="b yellow"><h3>It checks your ChatGPT, Claude and Gemini downloads</h3><p>Find the old chats that mention a password, a phone number or your health, so you know which ones to delete.</p></div>
+    <div class="b mint"><h3>It can check a team</h3><p>Set simple rules, like no leaked secrets. People share counts, never what their notes say. This part runs in Terminal for now.</p></div>
+    <div class="b panel"><h3>What it can't do</h3><p>It can't delete anything from ChatGPT's, Claude's or Gemini's servers, or show an AI's private reasoning. It finds secrets by matching patterns, so expect some misses and some false alarms.</p></div>
+  </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>What it can't do</h2>
-  <p>It can't read or delete what ChatGPT, Claude or Gemini store on their servers. For those, it checks the copy you download and tells you which chats to delete yourself.</p>
-  <p>It can't show an AI's private reasoning. It finds secrets and subjects by matching patterns, so expect some misses and some false alarms.</p>
-</div></section>
-
-<section id="start"><div class="wrap">
+<section id="start"><div class="wrap narrow">
   <h2>Get the Mac app</h2>
   <div class="go"><a class="button" href="https://github.com/prabhsimransingh/ai-memory-audit-site/releases/latest/download/AI-Memory-Audit-Apple-chip.zip">Download for Mac</a></div>
   <p class="dim">For Macs with an Apple chip (M1 or later) and macOS 12 or newer. To check yours, open the Apple menu and choose About This Mac.</p>
@@ -81,6 +102,14 @@
       <div class="go"><a class="button" data-buy="monthly" hidden>$5 a month</a><a class="button quiet" data-buy="yearly" hidden>$39 a year</a><a class="button quiet" data-buy="lifetime" hidden>$79 once</a></div>
       <form id="waitlist" hidden><label for="email">Email me when Pro goes on sale</label><div class="go"><input id="email" name="email" type="email" required autocomplete="email"><button class="button">Tell me</button></div><div id="status" role="status"></div></form></div>
   </div>
+</div></section>
+<section><div class="wrap narrow">
+  <h2>Good questions</h2>
+  <details><summary>I use ChatGPT, not Claude Code. Is this for me?</summary><p>Partly. The app can check a copy of your ChatGPT data for passwords and personal details. The notes, the score and the alerts only work with Claude Code.</p></details>
+  <details><summary>Does forgetting a note really remove it?</summary><p>Yes, it deletes the file, so your AI won't see it in new sessions. A copy stays on your computer for undo until you erase the copies in Settings. What you said in old sessions is still in the logs.</p></details>
+  <details><summary>Why does it say I have so many notes?</summary><p>Claude Code keeps separate notes for each folder you work in, and most are about the project, not about you. The app adds them all up and shows how many are of each kind.</p></details>
+  <details><summary>Is there a Windows version?</summary><p>Not yet. There's a Mac app for Apple chips, and a Terminal version for Linux and older Macs.</p></details>
+  <details><summary>Who made this?</summary><p>An independent developer. It isn't connected with Anthropic, OpenAI or Google.</p></details>
 </div></section>
 </main>
 <footer><div class="wrap">Independent software, not connected with Anthropic, OpenAI or Google. <a href="privacy.html">Privacy</a></div></footer>
