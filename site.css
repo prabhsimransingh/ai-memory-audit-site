@@ -128,3 +128,4 @@ section{padding:64px 0}.hero{padding:20px 0 60px}.hero .wrap,.steps{grid-templat
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 main.wrap h2{font-size:28px;letter-spacing:-.02em;margin:44px 0 10px}
 .brand i{font-style:normal;color:#ffc93d}
+.b.panel:last-child{grid-column:1/-1}
