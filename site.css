@@ -127,3 +127,4 @@ section{padding:64px 0}.hero{padding:20px 0 60px}.hero .wrap,.steps{grid-templat
 @media(max-width:600px){.mac{grid-template-columns:1fr;padding:22px;gap:14px}.mac h3{grid-column:1;margin:0}.wires{display:none}.deck{height:250px}.card{padding:24px 26px}.b{padding:26px}.cloud{padding:24px}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 main.wrap h2{font-size:28px;letter-spacing:-.02em;margin:44px 0 10px}
+.brand i{font-style:normal;color:#ffc93d}
